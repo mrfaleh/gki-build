@@ -28,7 +28,7 @@ jobs:
       - name: Sync GKI Source Code
         run: |
           mkdir -p ~/gki && cd ~/gki
-          repo init -u https://android.googlesource.com/kernel/manifest -b android12-5.10 --depth=1
+          repo init -u https://android.googlesource.com/kernel/manifest -b common-android12-5.10 --depth=1
           repo sync -j$(nproc) --no-tags --no-clone-bundle
 
       - name: Inject KernelSU-Next
